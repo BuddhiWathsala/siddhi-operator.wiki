@@ -1,4 +1,4 @@
-```
+```yaml
 # Change apiVersion v1alpha1 to v1alpha2 since we are changing existing entries
 apiVersion: siddhi.io/v1alpha2
 kind: SiddhiProcess
@@ -49,6 +49,10 @@ spec:
         name: NATS_CLUSTER_ID
         value: siddhi-stan
     image: "buddhiwathsala/siddhi-runner:0.1.1"
+    
+  # imagePullSecret have the secret which can be used to download custom siddhi runner private docker images or 
+  # download siddhi runner docker image from private registries.
+  imagePullSecret: foo
   
   # messagingSystem entry can have the configurations related to the messaging system to be used in the failover deployment
   messagingSystem: 
