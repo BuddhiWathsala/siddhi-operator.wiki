@@ -52,7 +52,7 @@ spec:
     
   # imagePullSecret have the secret which can be used to download custom siddhi runner private docker images or 
   # download siddhi runner docker image from private registries.
-  imagePullSecret: foo
+  imagePullSecret: siddhiio
   
   # messagingSystem entry can have the configurations related to the messaging system to be used in the failover deployment
   messagingSystem: 
