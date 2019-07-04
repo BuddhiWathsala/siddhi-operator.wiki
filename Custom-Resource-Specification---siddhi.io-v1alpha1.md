@@ -19,6 +19,7 @@ spec:
   pod: 
     image: siddhiio/siddhi-runner-alpine
     imageTag: "0.1.0"
+    imagePullSecret: siddhiio
   query: |
       @App:name("MonitorApp")
       @App:description("Description of the plan") 
