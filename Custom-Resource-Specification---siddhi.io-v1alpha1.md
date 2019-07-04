@@ -1,4 +1,4 @@
-```
+```yaml
 --- 
 apiVersion: siddhi.io/v1alpha1
 kind: SiddhiProcess
